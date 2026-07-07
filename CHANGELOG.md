@@ -16,6 +16,23 @@ All notable changes to this homelab are documented here.
 
 - Deploy TrueNAS
 
+## \[2026-07-07\]
+
+### Added
+- Created and initialized the `homelab-notes` Git repository
+- Connected the local repository to GitHub
+- Created the initial project structure
+- Added project documentation and README
+
+### Learned
+- `git add` — stage changes for the next commit
+- `git commit` — create a snapshot of staged changes
+- `git push` — upload commits to GitHub
+- Basic Git workflow (`status → add → commit → push`)
+
+### Notes
+- Learned that Git only pushes committed changes.
+- Learned that commit messages describe the changes made in each snapshot.
 
 ## \[2026-07-01\]
 
