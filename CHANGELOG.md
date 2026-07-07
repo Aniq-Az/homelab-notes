@@ -19,20 +19,29 @@ All notable changes to this homelab are documented here.
 ## \[2026-07-07\]
 
 ### Added
-- Created and initialized the `homelab-notes` Git repository
-- Connected the local repository to GitHub
-- Created the initial project structure
-- Added project documentation and README
+- Initialized the local Git repository.
+- Connected the repository to GitHub.
+- Created the initial project structure.
+- Added the first documentation and changelog.
 
 ### Learned
-- `git add` — stage changes for the next commit
-- `git commit` — create a snapshot of staged changes
-- `git push` — upload commits to GitHub
-- Basic Git workflow (`status → add → commit → push`)
+#### Linux
+- `mkdir` – Create directories.
+- `rm` – Remove files.
+- `rmdir` – Remove empty directories.
+- `cp` – Copy files and directories.
+- `mv` – Move or rename files and directories.
+
+#### Git
+- `git status` – View the repository status.
+- `git add` – Stage changes for the next commit.
+- `git commit` – Create a snapshot of staged changes.
+- `git push` – Upload commits to GitHub.
 
 ### Notes
-- Learned that Git only pushes committed changes.
-- Learned that commit messages describe the changes made in each snapshot.
+- Learned that Git only uploads committed changes.
+- Understood the workflow: edit → stage → commit → push.
+- Successfully pushed the first commit to GitHub.
 
 ## \[2026-07-01\]
 
